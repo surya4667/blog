@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Simple Blog</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="auth-section">
+  <h2>Login / Register</h2>
+  <input type="text" id="username" placeholder="Username">
+  <input type="password" id="password" placeholder="Password">
+  <button onclick="register()">Register</button>
+  <button onclick="login()">Login</button>
+</div>
+
+<div id="blog-section" class="hidden">
+  <h2>Welcome <span id="userDisplay"></span></h2>
+  <button onclick="logout()">Logout</button>
+
+  <h3>Create Post</h3>
+  <input type="text" id="postTitle" placeholder="Title">
+  <textarea id="postContent" placeholder="Write something..."></textarea>
+  <button onclick="createPost()">Post</button>
+
+  <h3>All Posts</h3>
+  <div id="posts"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
